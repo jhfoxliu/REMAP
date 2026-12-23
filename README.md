@@ -88,7 +88,7 @@ The types of expansion (in the ST tag):
 |   H                |  +1 EXPANDED                     | Homopolymer from +1. e.g., A+1AAA | 
 |   H1               |  +2 EXPANDED                     | Homopolymer from +2. e.g., C+1TTT |
 |   H2               |  +3 EXPANDED                     | Homopolymer from +3. e.g., T+1CAAAA |
-|   H3               |  +4 EXPANDED                     | Homopolymer from +4. e.g., G+1T1CAAAA |
+|   H3               |  +4 EXPANDED                     | Homopolymer from +4. e.g., G+1TCAAAA |
 |   UN               |  UNKNOWN                         | Unknown. When it is unknown, the `SS` tag will return the sequence of the softclipping. |
 |   RA_{seq1}_{seq2} |  Reanneal_{seq1}_{seq2}          | Ranneal event. {seq1} is the repeat motif, seq2 is the gapped sequence |
 |   SK               |  SKIPPED                         | Skip (deletion) of the homopolymer |
