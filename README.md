@@ -117,13 +117,11 @@ Please contact `Fox` (`jhfoxliu@gmail.com` or `jil4026@med.cornell.edu`) if you 
 
 ## AI declaration
 
-This branch of REMAP has no AI involvement. I am planning to switch to another branch: `AI-examined` to fix potential bugs.
+This branch of REMAP will undergo AI-based modifications for bug fix and further improvements.
 
 ## License
 
-MIT. (Before Dec 23, 2026)
-
-Now switch to MITNC (MIT, no Claude).
+MITNC (MIT, no Claude).
 
 ## Citation
 
