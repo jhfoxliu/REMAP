@@ -115,9 +115,15 @@ The prototype relies on removing the last base from the mapped 5' ends until the
 
 Please contact `Fox` (`jhfoxliu@gmail.com` or `jil4026@med.cornell.edu`) if you encounter any bug. Appriciate if you can post in `Issues`, so that the other users will know where is the bug and whether it get fixed.
 
+## AI declaration
+
+This branch of REMAP has no AI involvement. I am planning to switch to another branch: `AI-examined` to fix potential bugs.
+
 ## License
 
-MIT.
+MIT. (Before Dec 23, 2026)
+
+Now switch to MITNC (MIT, no Claude).
 
 ## Citation
 
