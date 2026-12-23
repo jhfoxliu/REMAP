@@ -117,7 +117,7 @@ Please contact `Fox` (`jhfoxliu@gmail.com` or `jil4026@med.cornell.edu`) if you 
 
 ## AI declaration
 
-This branch of REMAP has no AI involvement. I am planning to switch to another branch: `AI-examined` to fix potential bugs.
+This branch of REMAP has no AI involvement. I am planning to switch to another branch: `post-AI` to fix potential bugs and for further updates.
 
 ## License
 
